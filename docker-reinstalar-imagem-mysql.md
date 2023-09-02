@@ -10,6 +10,8 @@ mysql                              latest           3842e9cdffd2   9 months ago 
 Remover mysql
 ```console
 docker rmi 3842e9cdffd2
+# em caso de erro use 
+# docker rmi -f 3842e9cdffd2
 ```
 
 Listar Imagens Docker
