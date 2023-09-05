@@ -1,4 +1,5 @@
 ---- begin chatgpt----------
+
 A mensagem de erro "NET::ERR_CERT_COMMON_NAME_INVALID" ocorre geralmente em navegadores da web, como o Google Chrome, e indica um problema com o certificado SSL/TLS de um site. Este erro ocorre quando o nome comum (CN) especificado no certificado não corresponde ao domínio que você está tentando acessar. É uma característica de segurança projetada para proteger os usuários contra possíveis ataques de phishing ou ataques do tipo "man-in-the-middle" (homem no meio).
 
 Aqui estão algumas razões comuns pelas quais você pode encontrar esse erro:
@@ -32,6 +33,7 @@ Ignorar o Aviso (Não Recomendado): Como último recurso, você pode ignorar o a
 Lembre-se de que ignorar o aviso pode expô-lo a possíveis riscos de segurança, portanto, é crucial resolvê-lo para garantir uma conexão segura.
 
 ------- end chatgpt-----------------
+
 NET::ERR_CERT_COMMON_NAME_INVALID
 o SSL é o meusite.com
 vc está acessando localhost
@@ -41,10 +43,14 @@ Veja certificados
 
 
 Opção 1 - Sem sucesso
+
 Reset Internet
+
 https://www.action1.com/how-to-quickly-reset-the-network-settings-of-windows-10/
 
 
 Opção 2 - Acessa
+
 Desabilitar SSL invalido localhost
+
 chrome://flags/#allow-insecure-localhost
