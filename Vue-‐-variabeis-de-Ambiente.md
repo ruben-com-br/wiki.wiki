@@ -46,7 +46,10 @@ VUE_APP_NOT_SECRET_CODE=some_value  # variavel exposta
 As informações confidenciais devm ser armazenados no arquivo.local
 Exemplos: senhas
 ```
+# imprimir variavel de ambiente
+```js
+console.log(process.env.VUE_APP_NOT_SECRET_CODE)
+```
 
-
-
+# Fonte
 https://cli.vuejs.org/guide/mode-and-env.html#environment-variables
