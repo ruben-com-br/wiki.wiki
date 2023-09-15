@@ -12,3 +12,7 @@ wsl --list --verbose
 
 # Instalar Docker
 https://github.com/codeedu/wsl2-docker-quickstart
+
+# comandos
+vai para wik comandos
+https://github.com/rubengyn/wiki/wiki/docker-comandos-resumo
