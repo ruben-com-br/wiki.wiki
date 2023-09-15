@@ -1,0 +1,10 @@
+# Branchs
+## Branchs - READ
+
+List branchs
+GIT
+```shell
+git branch     # list LOCAL
+git branch -r  # list REMOTE
+git branch -a  # list LOCAL + REMOTE
+```
