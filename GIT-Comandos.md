@@ -1,3 +1,8 @@
+Atualizar Metadados
+```shell
+git fetch
+```
+
 # Branchs
 ## Branchs - READ
 
