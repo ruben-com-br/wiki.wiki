@@ -25,3 +25,6 @@ String que aceite valores nulos, coloque '?'
 funcao(str: String ? )
 ```
 
+# Estruturas de Controle de Fluxo e Coleções em Kotlin
+## Objetivo Geral
+Exp
