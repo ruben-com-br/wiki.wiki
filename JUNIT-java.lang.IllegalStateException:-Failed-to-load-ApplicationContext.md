@@ -9,6 +9,7 @@ java.lang.IllegalStateException: Failed to load ApplicationContext
 	at org.springframework.test.context.support.DependencyInjectionTestExecutionListener.prepareTestInstance(DependencyInjectionTestExecutionListener.java:83)
 	at org.springframework.boot.test.autoconfigure.SpringBootDependencyInjectionTestExecutionListener.prepareTestInstance
 ```
+Resumindo o java encontrou 2 classes princiapis
 
 # Diagnostico
 
