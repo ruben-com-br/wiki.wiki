@@ -26,6 +26,10 @@ public class nomedaClasseTest {
 # Tentativas [sucesso/tentativa]  repasse = 
 ### Tentativa: trocar @RunWith port ExtendWith [0/0] = 0%  repasse = 1
 
+| Tentativa | Fracasso    | Sucesso    | Repasse    |
+| :---:   | :---: | :---: | :---: |
+| 1 | 0   | 0   | 1   |
+
 
 Troque 
 ```java
