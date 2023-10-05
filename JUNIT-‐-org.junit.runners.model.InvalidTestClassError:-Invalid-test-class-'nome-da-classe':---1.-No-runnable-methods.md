@@ -18,19 +18,25 @@ org.junit.runners.model.InvalidTestClassError: Invalid test class 'com.viverebra
 
 # Diagnostico
 
-
+```java
+@RunWith(SpringRunner.class)
+public class nomedaClasseTest {
 ```
 
-```
+# Tentativas [sucesso/tentativa]  repasse = 
+### Tentativa: trocar @RunWith port ExtendWith [0/0] = 0%  repasse = 1
 
-# Tentativas [Tentativa/sucesso]
-### Tentativa: trocar @RunWith port ExtendWith [1/1] = 100%
 
 Troque 
 ```java
 @RunWith(SpringRunner.class)
+public class nomedaClasseTest {
 ```
 Por
 ```java
+@WebMvcTest(ServiceImpl.class)
+@ContextConfiguration(classes=ServiceImpl.class)
 @ExtendWith(SpringExtension.class)
 ```
+Repasse para 
+[https://github.com/rubengyn/wiki/wiki/JUNIT-%E2%80%90--ERRO-org.mockito.exceptions.base.MockitoException:--Cannot-mock-spy-class-org.jasypt.encryption.pbe.StandardPBEStringEncryptor-Mockito-cannot-mock-spy-because-:](Mockito cannot mock/spy because :  - final class)
