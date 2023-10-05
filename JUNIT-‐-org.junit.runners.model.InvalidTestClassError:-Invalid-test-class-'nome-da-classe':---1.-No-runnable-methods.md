@@ -39,4 +39,4 @@ Por
 @ExtendWith(SpringExtension.class)
 ```
 Repasse para 
-[https://github.com/rubengyn/wiki/wiki/JUNIT-%E2%80%90--ERRO-org.mockito.exceptions.base.MockitoException:--Cannot-mock-spy-class-org.jasypt.encryption.pbe.StandardPBEStringEncryptor-Mockito-cannot-mock-spy-because-:](Mockito cannot mock/spy because :  - final class)
+[https://github.com/rubengyn/wiki/wiki/JUNIT-%E2%80%90--ERRO-org.mockito.exceptions.base.MockitoException:--Cannot-mock-spy-class-org.jasypt.encryption.pbe.StandardPBEStringEncryptor-Mockito-cannot-mock-spy-because-:](Mockito cannot mock/spy because final class)
