@@ -4,10 +4,7 @@
 
 
 # Diagnostico
-
-```java
-
-```
+Erro ao conectar na VPN da Azure
 
 # Tentativas 
 ### Tentativa: 23-10-05 Excluir WANs
