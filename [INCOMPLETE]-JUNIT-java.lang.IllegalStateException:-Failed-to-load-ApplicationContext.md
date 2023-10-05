@@ -9,3 +9,22 @@ java.lang.IllegalStateException: Failed to load ApplicationContext
 	at org.springframework.test.context.support.DependencyInjectionTestExecutionListener.prepareTestInstance(DependencyInjectionTestExecutionListener.java:83)
 	at org.springframework.boot.test.autoconfigure.SpringBootDependencyInjectionTestExecutionListener.prepareTestInstance
 ```
+
+# Diagnostico
+
+CHATGPT
+```
+O erro "java.lang.IllegalStateException: Failed to load ApplicationContext" ocorre quando o Spring não consegue carregar o contexto de aplicação durante a execução de um teste. Isso pode acontecer por várias razões. Vamos examinar seu código de teste e ver se podemos identificar o problema.
+```
+
+# Tentativas
+### Tentativa: trocar @RunWith port ExtendWith
+
+Troque 
+```java
+@RunWith(SpringRunner.class)
+```
+Por
+```java
+@ExtendWith(SpringExtension.class)
+```
