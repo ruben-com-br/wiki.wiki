@@ -17,8 +17,8 @@ CHATGPT
 O erro "java.lang.IllegalStateException: Failed to load ApplicationContext" ocorre quando o Spring não consegue carregar o contexto de aplicação durante a execução de um teste. Isso pode acontecer por várias razões. Vamos examinar seu código de teste e ver se podemos identificar o problema.
 ```
 
-# Tentativas
-### Tentativa: trocar @RunWith port ExtendWith
+# Tentativas [Tentativa/sucesso]
+### Tentativa: trocar @RunWith port ExtendWith [1/1] = 100%
 
 Troque 
 ```java
