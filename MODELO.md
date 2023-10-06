@@ -13,9 +13,9 @@
 # Tentativas 
 ### Tentativa: 
 
-| Tentativa | Fracasso    | Sucesso    | Repasse    |
+| Tentativa | Sucesso   |  Fracasso    | Repasse    |
 | :---:   | :---: | :---: | :---: |
-| 1 | 0   | 0   | 1   |
+| 1 | 1   | 0   | 0   |
 
 
 Troque 
