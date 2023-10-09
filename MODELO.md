@@ -4,11 +4,15 @@
 
 ```
 
+***
+
 # Diagnostico
 
 ```java
 
 ```
+
+***
 
 # Tentativas 
 ### Tentativa: 
@@ -26,6 +30,10 @@ Por
 ```java
 
 ```
+
+
+***
+
 # Repasse para 
 
 
