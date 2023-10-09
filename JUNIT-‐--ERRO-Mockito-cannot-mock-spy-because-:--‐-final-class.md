@@ -36,6 +36,7 @@ com o conteudo
 ```java
 mock-maker-inline
 ```
+fonte: https://javadoc.io/static/org.mockito/mockito-core/5.6.0/org/mockito/Mockito.html#Mocking_Final
 
 ***
 
