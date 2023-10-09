@@ -18,7 +18,27 @@ ChatGPT
 
 ```
 
+***
+
 # Tentativas
+### Tentativa: mock-maker-inline
+| Tentativa | Sucesso | Fracasso       | Repasse    |
+| :---:   | :---: | :---: | :---: |
+| 1 | 1   | 0   | 0   |
+
+
+Adicione um arquivo
+```shell
+src/test/resources/mockito-extensions/org.mockito.plugins.MockMaker
+```
+
+com o conteudo
+```java
+mock-maker-inline
+```
+
+***
+
 ### Tentativa: trocar @RunWith port ExtendWith
 
 | Tentativa | Sucesso | Fracasso       | Repasse    |
@@ -40,6 +60,8 @@ Solucao
 ```java
 request.setPortal(PortalOrigin.VALOR1);
 ```
+
+***
 
 Repasse para 
 
