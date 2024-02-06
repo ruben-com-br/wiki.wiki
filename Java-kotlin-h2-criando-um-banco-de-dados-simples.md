@@ -10,13 +10,12 @@ Adicione a dependência ao seu arquivo pom.xml (para Maven) ou build.gradle (par
 
 Para Maven:
 
-xml
-Copy code
+`
 <dependency>
     <groupId>com.h2database</groupId>
     <artifactId>h2</artifactId>
     <version>1.4.200</version> <!-- Verifique a versão mais recente no repositório Maven -->
-</dependency>
+</dependency>`
 Para Gradle:
 
 gradle
