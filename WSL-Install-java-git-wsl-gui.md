@@ -11,3 +11,11 @@ https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/generic-linux-install.
 
 # Install maven
 https://phoenixnap.com/kb/install-maven-on-ubuntu
+
+# instalar gui
+# windows 
+wsl --update 
+wsl --update --web-download # caso de erro
+
+# linux
+sudo apt install nautilus -y
