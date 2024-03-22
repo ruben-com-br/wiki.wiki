@@ -1,3 +1,8 @@
+
+# instalar docker
+Tutorial - instalar wsl
+
+https://github.com/codeedu/wsl2-docker-quickstart#docker-engine-docker-nativo-diretamente-instalado-no-wsl2
 # iniciar/status docker
 
 ```shell
