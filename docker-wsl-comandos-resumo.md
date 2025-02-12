@@ -17,3 +17,12 @@ sudo docker-compose up
 ```
 * obs: na primeira vez pode usar o up, 
 mas sempre que tiver uma alteração use o build, e depois o up
+
+# docker comandos
+```shell
+# containers
+sudo docker ps                            # ver containers em execucao
+sudo docker ps -a                         # ver containers em execucao e os pardos
+sudo docker stop nome_ou_id_container     # parar container
+sudo docker rm nome_ou_id_container       # remover container
+```
