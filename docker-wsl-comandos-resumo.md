@@ -25,4 +25,9 @@ sudo docker ps                            # ver containers em execucao
 sudo docker ps -a                         # ver containers em execucao e os pardos
 sudo docker stop nome_ou_id_container     # parar container
 sudo docker rm nome_ou_id_container       # remover container
+
+# postgres
+docker pull postgres                      # baixar ultima versao estavel
+docker pull postgres:9.6                  # baixar versao especifica
+
 ```
