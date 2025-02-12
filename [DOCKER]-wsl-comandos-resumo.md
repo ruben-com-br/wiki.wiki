@@ -29,5 +29,14 @@ sudo docker rm nome_ou_id_container       # remover container
 # postgres
 docker pull postgres                      # baixar ultima versao estavel
 docker pull postgres:9.6                  # baixar versao especifica
+# rodar container postgres fora do container (DBeaver, pgAdmin)
+docker run --name meu_postgres -e POSTGRES_PASSWORD=adm -p 5432:5432 -d postgres
+# rodar container postgres dentro do container
+docker exec -it meu_postgres psql -U postgres
+# comandos postgre
+CREATE DATABASE meu_banco;                # criar banco
+\l                                        # listar bancos
+\q                                        # sair
 
+CREATE DATABASE meu_banco;
 ```
