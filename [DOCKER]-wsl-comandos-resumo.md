@@ -23,6 +23,7 @@ mas sempre que tiver uma alteração use o build, e depois o up
 # containers
 sudo docker ps                            # ver containers em execucao
 sudo docker ps -a                         # ver containers em execucao e os parados
+sudo docker start nome_ou_id_container    # iniciar container
 sudo docker stop nome_ou_id_container     # parar container
 sudo docker rm nome_ou_id_container       # remover container
 
