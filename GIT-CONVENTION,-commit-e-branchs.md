@@ -8,8 +8,7 @@
 
 
 # Commit
-_tipo (local opcional) : mensagem_
-
+### Types/Tipos:
 ```
 build: Changes that affect the build system or external dependencies (example scopes: gulp, broccoli, npm)
 build: Alterações que afetam o sistema de build ou dependências externas (exemplos de escopos: gulp, broccoli, npm)
@@ -61,4 +60,15 @@ chore: Alterações que não afetam o código de produção ou a lógica do sist
 Ex: chore: update dependencies in package.json
 Ex: chore: atualizar dependências no package.json
 ```
-www.conventionalcommits.org/pt-br/v1.0.0/
+
+### Global/Local:
+
+```
+_tipo (local opcional) : mensagem_
+
+feat(authentication): add user login functionality  
+feat(autenticação): adicionar funcionalidade de login do usuário  
+
+fix: resolve issue with broken search feature  
+fix: corrigir problema com a funcionalidade de busca quebrada  
+```
