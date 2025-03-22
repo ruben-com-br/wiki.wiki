@@ -1,59 +1,49 @@
-# 📜 10 Mandamentos para Criação de Commits
+# Guia de Mandamentos para Criação de Commits
 
-Criar commits bem estruturados melhora a rastreabilidade, facilita revisões e mantém um histórico limpo do projeto. Aqui estão **10 mandamentos essenciais** para escrever commits eficazes:
+## O que são Commits? 💻
 
-## ✅ Os 10 Mandamentos Principais
+**Commits** são unidades de trabalho no sistema de controle de versão, como o **Git**, que registram mudanças no código fonte. Cada commit deve ser uma ação atômica, ou seja, uma mudança completa e consistente. A boa prática de criação de commits ajuda a manter o histórico do projeto limpo, claro e fácil de entender.
 
-| #  | Regra                                          | ✅ Bom Exemplo                                    | ❌ Ruim Exemplo                                  |
-|----|-----------------------------------------------|--------------------------------------------------|------------------------------------------------|
-| 1  | **Escreva mensagens claras e objetivas**     | `fix: corrige bug na validação de login`        | `Arrumei um bug`                               |
-| 2  | **Use o padrão imperativo**                  | `add: implementa funcionalidade de exportação`  | `Adicionando funcionalidade de exportação`    |
-| 3  | **Mantenha a primeira linha curta (< 72c)**  | `refactor: melhora estrutura do serviço X`      | `Refatoração do serviço X para melhorar a organização do código e facilitar a manutenção futura` |
-| 4  | **Se necessário, adicione descrição detalhada** | `feat: adiciona suporte a múltiplos usuários`
+## 10 Mandamentos Principais para a Criação de Commits 📜
 
-  `
-  - Implementa suporte a múltiplos usuários
-  - Atualiza testes unitários
-  - Melhora a estrutura do banco de dados
-  ` | `Mudanças no sistema`                           |
-| 5  | **Agrupe mudanças relacionadas**             | Um commit por funcionalidade                     | Vários arquivos alterados sem relação         |
-| 6  | **Evite commits gigantes**                   | Pequenos commits frequentes                     | Um único commit para 500+ linhas de código    |
-| 7  | **Não faça commits quebrados**               | O código deve sempre rodar corretamente         | Commits com código quebrado                   |
-| 8  | **Siga convenções de mensagens**             | `fix:`, `feat:`, `refactor:`, `docs:`, etc.     | Mensagens sem padrão                          |
-| 9  | **Evite mensagens genéricas**                | `fix: corrige erro na API de pedidos`           | `Correções feitas`                            |
-| 10 | **Referencie issues ou tarefas quando possível** | `feat: adiciona upload de imagens (closes #32)` | `Fiz uma alteração`                           |
+| **#** | **Mandamento**                                     | **Exemplo Bom** 🟢                                                                                                                                         | **Exemplo Ruim** 🔴                                                                                                                               |
+|-------|-----------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1     | **Faça Commits Pequenos e Atômicos**                | Commit relacionado a uma única mudança: `git commit -m "Corrige bug de login"`                                                                        | Commit que mistura múltiplas mudanças: `git commit -m "Corrige bug de login, melhora layout e adiciona nova funcionalidade"`                       |
+| 2     | **Use Mensagens de Commit Claras e Descritivas**    | `git commit -m "Adiciona validação de campo 'email' no formulário de cadastro"`                                                                       | `git commit -m "Fix"`, `git commit -m "Algumas mudanças"` sem explicar claramente o que foi alterado                                           |
+| 3     | **Evite Commits Desnecessários**                    | Commit apenas quando houver uma alteração relevante no código ou um progresso significativo no trabalho                                               | Fazer commits desnecessários, como `git commit -m "Atualiza README"`, quando as mudanças são triviais ou irrelevantes para o projeto             |
+| 4     | **Não Deixe Commits Incompletos ou Quebrados**      | `git commit -m "Finaliza integração com API de pagamentos"`<br>Confirmar que a funcionalidade está completa antes de commitar                       | Commit de uma funcionalidade inacabada: `git commit -m "Começa integração com API de pagamentos"` sem garantir que a funcionalidade está funcional |
+| 5     | **Comente o 'Porquê', Não Só o 'O Quê'**            | `git commit -m "Refatora função de busca para melhorar desempenho, evitando iteração desnecessária"`                                                  | `git commit -m "Refatoração da função de busca"`, sem explicar o motivo da mudança ou o impacto da alteração                                    |
+| 6     | **Mantenha o Formato Padrão para Mensagens**        | `git commit -m "Tipo: descrição breve da mudança"`, onde o tipo pode ser `feat`, `fix`, `docs`, etc. (ex: `feat: adiciona novo campo ao formulário`) | Usar mensagens sem padrão: `git commit -m "modifica coisas"` ou `git commit -m "update"`                                                        |
+| 7     | **Não Faça Commits com Arquivos Desnecessários**    | Comitar somente arquivos relevantes para a mudança, por exemplo: `git add src/main.py`                                                                | Comitar arquivos desnecessários, como configurações temporárias, `git add *` sem especificar os arquivos relevantes                              |
+| 8     | **Use Commits para Registros de Funcionalidades**   | `git commit -m "Adiciona testes unitários para a função de login"`                                                                                   | `git commit -m "testando coisas"`, sem ser claro sobre o que está sendo testado e sem associar a uma funcionalidade específica                    |
+| 9     | **Evite Commits de Última Hora**                    | Realize commits regulares e ao longo do desenvolvimento, em vez de fazer um grande commit no final do dia                                             | Commit de última hora: `git commit -m "Commit final de todo o trabalho do dia"`, sem dividir o trabalho em pequenas partes                      |
+| 10    | **Revise Seus Commits Antes de Comitar**            | Revise os arquivos antes de fazer o commit, garantindo que o que você está incluindo está correto                                                     | Fazer commit sem revisar: `git commit -m "Corrige bugs"`, quando na verdade o commit inclui erros e alterações indesejadas no código            |
 
----
+## 20 Mandamentos Adicionais para a Criação de Commits 👇
 
-## 📜 20 Mandamentos Adicionais
+| **#** | **Mandamento**                                      | **Exemplo Bom** 🟢                                                                                                                                         | **Exemplo Ruim** 🔴                                                                                                                                |
+|-------|------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| 11    | **Use Prefixos para Tipos de Mudanças**              | `feat: implementa nova funcionalidade de cadastro`<br>`fix: corrige erro ao salvar no banco`                                                           | `git commit -m "feat: algo"` ou `git commit -m "algo"` sem um prefixo claro ou tipo definido                                                    |
+| 12    | **Evite Commits que Não Refletem a Real Mudança**    | Commit que reflete exatamente o que foi alterado: `git commit -m "Adiciona middleware de autenticação JWT"`                                              | `git commit -m "corrige"`, mas não deixa claro qual erro foi corrigido ou qual funcionalidade foi modificada                                       |
+| 13    | **Não Use Commit para Desfazer Mudanças**            | Use `git revert` para desfazer um commit e não apenas criar um commit que "anula" mudanças anteriores                                                  | Criar um commit para "desfazer" mudanças sem usar o comando correto: `git commit -m "undo"`.                                                     |
+| 14    | **Não Use Commits para Experimentação**              | Commit para mudanças com propósito claro, como `git commit -m "Adiciona integração com novo banco de dados"`                                            | Usar commits como teste ou experimentação, como `git commit -m "tentando algo novo"` sem intenção real de mudança no código                      |
+| 15    | **Consistência no Uso de Tempo**                     | `git commit -m "Adiciona nova funcionalidade para upload de arquivos no servidor"`                                                                    | `git commit -m "Adicionando arquivos"`, sem clareza sobre o que está sendo feito                                                                 |
+| 16    | **Use `git commit --amend` para Corrigir Commits**    | Corrigir um erro em um commit anterior sem criar um novo commit: `git commit --amend`                                                                  | Criar múltiplos commits para corrigir algo que poderia ser ajustado no último commit com `--amend`                                                |
+| 17    | **Agrupe Commits Relacionados**                      | Quando for implementar uma funcionalidade, agrupe todas as mudanças em um único commit relevante e coeso                                              | Fazer múltiplos commits para alterações pequenas e não relacionadas, como `git commit -m "corrige bug A"` e `git commit -m "corrige bug B"`     |
+| 18    | **Evite Commit de Arquivos Binários**                 | Evite comitar arquivos binários grandes, como imagens ou vídeos, diretamente no repositório. Use **Git LFS** para arquivos grandes.                     | Comitar arquivos binários grandes sem utilizar ferramentas como Git LFS: `git commit -m "Adiciona imagem grande"`                                 |
+| 19    | **Mantenha uma História Linear com Rebase**          | Usar `git rebase` para manter uma linha do tempo clara e evitar merges desnecessários                                                                 | Criar commits de merge desnecessários com `git merge` quando se pode usar `git rebase` para uma linha de desenvolvimento mais limpa              |
+| 20    | **Evite Commits Automáticos com Geração de Arquivos**| Commit de arquivos gerados automaticamente apenas quando realmente necessário e não os inclua em commits automáticos                                   | Incluir arquivos de compilação ou temporários, como `dist/` ou `node_modules/`, em commits sem necessidade                                        |
+| 21    | **Respeite as Convenções de Git Flow**               | Seguir convenções como Git Flow, com branches `feature/`, `release/` e `hotfix/` corretamente e sempre com commits claros                             | Não seguir convenções de branching e ter commits confusos sem uma estrutura bem definida                                                          |
+| 22    | **Use um Formato Consistente para Mensagens**        | Usar uma estrutura consistente como `git commit -m "tipo: descrição breve"` com tipos bem definidos como `fix`, `feat`, `chore`                        | Usar um estilo inconsistente nas mensagens de commit, como misturar diferentes formas de começar a mensagem, como `git commit -m "Ajusta..."`    |
+| 23    | **Evite Commitar Mensagens Irrelevantes**            | Mensagens claras como `git commit -m "Refatora o cálculo de comissão para simplificar"`                                                              | `git commit -m "Modifica"`, sem deixar claro o que foi alterado, o que torna a mensagem irrelevante                                              |
+| 24    | **Não Faça Commits com Mensagens de Erro**           | `git commit -m "Corrige erro ao tentar salvar cliente no banco de dados"`                                                                             | `git commit -m "Erro"`, ou `git commit -m "Fixes"`, sem dar um contexto sobre o problema que foi resolvido                                        |
+| 25    | **Use Commits para Adicionar ou Atualizar Funcionalidades** | `git commit -m "Adiciona funcionalidade de login com Google"`                                                                                     | `git commit -m "Atualiza coisas"`, sem uma descrição clara do que foi realmente modificado ou melhorado                                           |
+| 26    | **Evite Commit de Dados Temporários**                | Evite comitar dados temporários ou configurações locais que não afetam o projeto, como arquivos `.env`                                                | Commitar arquivos temporários ou específicos de ambiente como `git commit -m "Adiciona .env de desenvolvimento"`                                 |
+| 27    | **Revise as Mudanças Antes de Comitar**              | Sempre revise as alterações com `git diff` antes de comitar                                                                                           | Fazer commit sem revisar: `git commit -m "Mudanças no código"` sem visualizar as alterações feitas                                              |
+| 28    | **Fazer Commits de Melhorias Continuamente**         | Commit para pequenas melhorias contínuas: `git commit -m "Melhora desempenho na função de cálculo de juros"`                                           | `git commit -m "Melhora geral"` sem detalhamento sobre qual melhoria foi feita                                                                  |
+| 29    | **Adicione Tarefas Pendentes Quando Necessário**     | Quando necessário, adicione um item para tarefas futuras: `git commit -m "Fix: Corrige bug no cadastro de usuário, pendente revisar segurança"`        | Esquecer de adicionar comentários para mudanças que precisam ser revisadas mais tarde, como `git commit -m "Fix"`, sem o detalhamento necessário |
+| 30    | **Evite Commits de Atualizações Não Relacionadas ao Código** | Não commitar atualizações de ambiente ou de ferramentas sem relação direta ao código, como `git commit -m "Atualiza versão do Node.js"`                 | Commitar mudanças de ambiente ou de dependências, como alterações no `package.json` sem justificar seu impacto no código                           |
 
-Para um controle de versão mais eficiente, aqui estão **20 boas práticas extras**:
+## Conclusão
 
-| #  | Regra                                          | ✅ Bom Exemplo                                    | ❌ Ruim Exemplo                                  |
-|----|-----------------------------------------------|--------------------------------------------------|------------------------------------------------|
-| 11 | **Evite commits desnecessários**             | Commits apenas para mudanças relevantes         | `Pequena alteração no README novamente`       |
-| 12 | **Não commit mensagens sem sentido**         | `style: ajusta espaçamento no CSS`              | `asdfjkl;`                                     |
-| 13 | **Não inclua arquivos temporários**          | Apenas código e arquivos essenciais             | `commitando node_modules`                      |
-| 14 | **Use commits para documentar o progresso**  | Commits incrementais e explicativos             | Um único commit gigantesco para um projeto inteiro |
-| 15 | **Prefira commits menores e frequentes**     | Atualizações pequenas e contínuas               | Deixar para commitar só no final              |
-| 16 | **Não misture múltiplas alterações**         | Separar melhorias, correções e features         | Commit que adiciona feature e corrige bug junto |
-| 17 | **Use commits atômicos**                     | Um commit = uma alteração lógica                | Um commit alterando múltiplas áreas diferentes |
-| 18 | **Escreva commits pensando na equipe**       | Mensagens claras e úteis para outros devs       | Mensagens vagas e sem contexto                 |
-| 19 | **Não suba código temporário ou de teste**   | `git add` apenas no que faz sentido             | `console.log('teste')` em produção             |
-| 20 | **Se necessário, use rebase para organizar histórico** | `git rebase -i` para limpar commits desnecessários | Histórico bagunçado e cheio de "Correções" |
-| 21 | **Evite commits com "WIP" (Work In Progress)** | `feat: adiciona tela de login funcional`        | `WIP: trabalhando na tela de login`           |
-| 22 | **Não faça commits sem revisar o código**    | Testar antes de commitar                        | `commitando sem testar`                        |
-| 23 | **Use `.gitignore` corretamente**            | Ignorar arquivos desnecessários                 | Adicionar arquivos de configuração local       |
-| 24 | **Use `git commit --amend` para corrigir pequenos erros** | Ajustar o último commit antes de enviar         | Criar um novo commit só para corrigir um typo  |
-| 25 | **Evite commits com comentários pessoais**   | `fix: corrige erro na validação`                | `Arrumei essa porcaria de bug`                 |
-| 26 | **Evite commits de "merge" desnecessários** | `git pull --rebase` antes de subir código       | `Merge branch 'main'` a cada alteração         |
-| 27 | **Se possível, escreva commits em inglês**   | `feat: add new payment method`                  | `Adicionado novo método de pagamento`          |
-| 28 | **Faça squash em commits pequenos e redundantes** | `git rebase -i HEAD~4` para unir commits        | Vários commits pequenos como "Correção 1", "Correção 2" |
-| 29 | **Use tags para marcar versões significativas** | `git tag -a v1.0.0 -m "Primeira versão"`        | Não usar tags                                  |
-| 30 | **Seja consistente no estilo dos commits**   | Seguir um padrão como Conventional Commits      | Misturar estilos diferentes sem padrão         |
-
----
-
-## 🎯 Conclusão
-
-Seguir essas práticas torna o histórico do projeto **mais limpo, compreensível e profissional**. Bons commits ajudam toda a equipe a entender a evolução do código e facilitam a manutenção futura! 🚀
+Seguindo essas práticas e mandamentos para criação de commits, você conseguirá manter seu histórico de código claro, organizado e com mensagens significativas. Isso facilita a colaboração em equipe e melhora a manutenção do projeto ao longo do tempo.
