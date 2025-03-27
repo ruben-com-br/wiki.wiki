@@ -15,24 +15,24 @@ public record SelectOptionResponseDTO(Long value, String text) {
 
 ### Repository
 ```java
-    // Setor -> SelectOptionResponseDTO, ordenado por nomeSetor
-        public List<SelectOptionResponseDTO> buscarNucleosRegionais() {
+    // Setor -> SelectOptionResponseDTO, ordenado por nome
+        public List<SelectOptionResponseDTO> listar() {
         CriteriaBuilder criteriaBuilder = entityManager.getCriteriaBuilder();
         CriteriaQuery<SelectOptionResponseDTO> criteriaQuery = criteriaBuilder.createQuery(SelectOptionResponseDTO.class);
         Root<Setor> setorRoot = criteriaQuery.from(Setor.class);
 
         var select = criteriaBuilder.construct(
                 SelectOptionResponseDTO.class,
-                setorRoot.get(COD_SETOR),
-                setorRoot.get(NOME_SETOR)
+                setorRoot.get(ID),
+                setorRoot.get(NOME)
         );
 
         var where = criteriaBuilder.equal(
-                setorRoot.get(ORGAO_UNIDADE)
-                         .get(COD_ORGAO_UNIDADE), COD_ORGAO_UNIDADE_NUCLEO_REGIONAL
+                setorRoot.get(UNIDADE)
+                         .get(COD_UNIDADE), COD_UNIDADE_CENTRAL
         );
 
-        var orderBy = criteriaBuilder.asc(setorRoot.get(NOME_SETOR));
+        var orderBy = criteriaBuilder.asc(setorRoot.get(NOME));
 
         criteriaQuery.select(select)
                      .where(where)
