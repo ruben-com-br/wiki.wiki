@@ -1,6 +1,10 @@
 
 Repository SelectOption
 ```java
+    private static final String ATIVO = Setor.Fields.ativo;
+    private static final String COD_SETOR = Setor.Fields.codSetor;
+    private static final String NOME_SETOR = Setor.Fields.nomeSetor;
+
     // Setor -> SelectOptionResponseDTO, ordenado por nome
         public List<SelectOptionResponseDTO> listar() {
         CriteriaBuilder criteriaBuilder = entityManager.getCriteriaBuilder();
