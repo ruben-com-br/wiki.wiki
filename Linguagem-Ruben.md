@@ -1,9 +1,10 @@
-```kotlin
-fun main() {
-}
+```ruby
+def 📄(message) = print(message)  # Imprime mensagem sem quebra
+def 🖨️(message) = puts(message)  # Imprime mensagem com quebra
 
-// - - - - - - - - - - - - - - - - - -
-fun 📄(message: String) = print(message) 
-fun 🖨️(message: String) = println(message)
+# -----------------------------------
+#          EXECUÇÃO PRINCIPAL
+# -----------------------------------
+🖨️('Hello World!')               # Saída: Hello World!
 
 ```
