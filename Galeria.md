@@ -112,3 +112,32 @@ RegrasMotivoJustificativa -[hidden]-> JustificativaServidor
 
 @enduml
 ```
+
+
+```md
+`markdown
+text
+**COMANDO PADRONIZADO PARA DIAGRAMAS JPA**
+
+Analise qualquer método JPA e gere um diagrama PlantUML com estas especificações:
+
+plantuml
+@startuml
+right to left direction
+skinparam linetype ortho
+skinparam nodesep 20
+skinparam ranksep 30
+hide circle
+
+' Padrão de entidade:
+entity NomeEntidade {
+  + id_entidade [PK]
+  --
+  campo_relevante1: tipo
+  campo_relevante2: tipo
+}
+
+' Padrão de relacionamento:
+EntidadeOrigem <-- EntidadeDestino
+@enduml
+```
