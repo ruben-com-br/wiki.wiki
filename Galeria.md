@@ -31,3 +31,84 @@ Repository SelectOption
         return entityManager.createQuery(criteriaQuery).getResultList();
     }
 ```
+
+Repository to diagram -> https://editor.plantuml.com/
+```md
+@startuml
+
+left to right direction
+skinparam linetype ortho
+skinparam nodesep 20
+skinparam ranksep 30
+hide circle
+
+' Entidades organizadas em árvore
+entity Servidor {
+  + codServidor [PK]
+  --
+  nome: varchar(100)
+}
+
+entity Setor {
+  + codSetor [PK]
+  --
+  nomeSetor: varchar(100)
+}
+
+entity SetorServidor {
+  + codSetorServidor [PK]
+  --
+  + codServidor [FK]
+  + codSetor [FK]
+}
+
+entity RegrasMotivoJustificativa {
+  + codMotivoJustificativa [PK]
+  --
+  descricaoMotivo: varchar(100)
+}
+
+entity JustificativaServidor {
+  + codJustificativaServidor [PK]
+  --
+  descricaoJustificativa: text
+  arquivo: varchar(255)
+  horaInicio: time
+  horaFim: time
+}
+
+entity DataJustificativa {
+  + idDataJustificativa [PK]
+  --
+  + codJustificativaServidor [FK]
+  dataJustificada: date
+}
+
+entity Situacao {
+  + codSituacao [PK]
+  --
+  descricaoSituacao: varchar(50)
+}
+
+entity SituacaoDataJustificativa {
+  + idSituacaoDataJustificativa [PK]
+  --
+  + idDataJustificativa [FK]
+  + codSituacao [FK]
+}
+
+' Relacionamentos em árvore
+Servidor --> SetorServidor
+Setor --> SetorServidor
+SetorServidor --> JustificativaServidor
+RegrasMotivoJustificativa --> JustificativaServidor
+JustificativaServidor --> DataJustificativa
+DataJustificativa --> SituacaoDataJustificativa
+Situacao --> SituacaoDataJustificativa
+
+' Layout improvements
+Servidor -[hidden]-> Setor
+RegrasMotivoJustificativa -[hidden]-> JustificativaServidor
+
+@enduml
+```
