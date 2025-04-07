@@ -123,7 +123,7 @@ Analise qualquer método JPA e gere um diagrama PlantUML com estas especificaç�
 
 plantuml
 @startuml
-right to left direction
+left to right direction
 skinparam linetype ortho
 skinparam nodesep 20
 skinparam ranksep 30
