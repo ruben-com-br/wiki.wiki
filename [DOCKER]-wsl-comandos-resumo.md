@@ -33,6 +33,7 @@ docker pull postgres:9.6                  # baixar versao especifica
 
 docker run --name meu_postgres -e POSTGRES_PASSWORD=adm -p 5432:5432 -d postgres # rodar container postgres fora do container (DBeaver, pgAdmin)
 docker exec -it meu_postgres psql -U postgres # rodar container postgres dentro do container
+docker start meu_postgres
 
 # comandos postgre
 CREATE DATABASE meu_banco;                # criar banco
