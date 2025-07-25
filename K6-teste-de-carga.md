@@ -2,12 +2,14 @@
 import http from 'k6/http';
 import { check, sleep } from 'k6';
 
+// ---------------------------------------------------------
 // teste smoke = para validar se o endpoint esta funcionando
 // export let options = {
 //   vus: 1, // usuários virtuais simultâneos
 //   duration: '30s', // tempo de execução do teste
 // };
 
+// ---------------------------------------------------------
 // teste load = performance
 // teste load - carga constante - varios usuarios
 // export let options = {
@@ -25,6 +27,63 @@ export let options = {
   ]
 };
 
+
+// ---------------------------------------------------------
+// teste Stress - aumenta gradualmente
+export let options = {
+  stages: [
+    { duration: '2m', target: 100 },
+    { duration: '5m', target: 100 },
+    { duration: '2m', target: 200 },
+    { duration: '5m', target: 200 },
+    { duration: '2m', target: 300 },
+    { duration: '5m', target: 300 },
+    { duration: '2m', target: 400 },
+    { duration: '5m', target: 400 },
+    { duration: '10m', target: 0 },
+  ]
+};
+
+
+// ---------------------------------------------------------
+// teste spike - aumenta rapidamente
+export let options = {
+  stages: [
+    { duration: '10s', target: 100 },
+    { duration: '1m', target: 100 },
+    { duration: '10s', target: 1400 },
+    { duration: '3m', target: 1400 },
+    { duration: '10s', target: 100 },
+    { duration: '3m', target: 300 },
+    { duration: '2m', target: 400 },
+    { duration: '5m', target: 400 },
+    { duration: '10m', target: 0 },
+  ]
+};
+
+
+// ---------------------------------------------------------
+// Soak Test = longo periodo de tempo
+export let options = {
+  stages: [
+    { duration: '2m', target: 400 },    // inicia de 0 usuarioas até 400 em 2 minutos
+    { duration: '3h56m', target: 400 }, // permance com 400 usuarios durante 10 minutos
+    { duration: '2m', target: 0 },    // reduz gradativamente até 0 usurios durante 5 minutos
+  ]
+};
+
+
+// ---------------------------------------------------------
+// Breaking point Test = até falhar
+export let options = {
+  executor: 'ramping-arrival-rate',
+  stages: [
+    { duration: '2h', target: 20000}, // 0 a 20k usuarios em 2 horas
+  ], 
+};
+}
+
+}
 export default function () {
   
   const BASE_URL= `https://site.com`
