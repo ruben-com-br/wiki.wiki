@@ -124,3 +124,13 @@ export function teardown(data){
 }
 
 ```
+### Modulos HTTP
+```js
+// inicialização
+import http from 'k6/http';
+
+export default funcion(){
+	http.get('http://teste.k6.io")
+}
+
+```
