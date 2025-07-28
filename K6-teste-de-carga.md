@@ -99,3 +99,28 @@ export default function () {
 
 }
 ```
+### Ciclo de vida
+```js
+// inicialização
+import sleep from 'k6';
+
+// configuração
+export const options = {
+	vus: 1,
+	duration: 10s
+}
+
+
+// 3 .execução  // codigo vu
+export default function (){
+	console.log("testando o k6")
+	sleep(1);
+}
+
+
+// 4. desmontangem (opcional)
+export function teardown(data){
+	console.log(data)
+}
+
+```
