@@ -21,3 +21,11 @@ git config --global alias.brhfx '!f() { git checkout -b hotfix/$1; }; f'
 ```shell
 git config --global alias.fp "!git fetch && git pull"
 ```
+
+### outros
+```shell
+# git checkout homolog
+git config --global alias._ch "checkout homolog"
+
+```
+
