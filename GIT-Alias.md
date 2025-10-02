@@ -14,3 +14,10 @@ git config --global alias.brfx '!f() { git checkout -b fix/$1; }; f'
 git config --global alias.brhfx '!f() { git checkout -b hotfix/$1; }; f'
 ```
 
+
+
+
+### git fetch ; git pull
+```shell
+git config --global alias.fp "!git fetch && git pull"
+```
