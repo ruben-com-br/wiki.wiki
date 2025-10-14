@@ -27,5 +27,8 @@ git config --global alias.fp "!git fetch && git pull"
 # git checkout homolog
 git config --global alias._ch "checkout homolog"
 
+# git clone com token
+git config --global alias.ct- '!f() { git clone https://ghp_abcdefghijklimno@$1; }; f'
+
 ```
 
