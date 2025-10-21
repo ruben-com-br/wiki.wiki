@@ -1,5 +1,10 @@
 
+git config --get-regexp ^alias\.
 
+### View all
+```shell
+git config --get-regexp ^alias\.
+```
 
 
 ### Create Branch
