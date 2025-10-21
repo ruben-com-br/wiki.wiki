@@ -6,6 +6,9 @@ git config --get-regexp ^alias\.
 git config --get-regexp ^alias\.
 ```
 
+```shell
+git config --global alias.alias- '!git config --get-regexp ^alias\.'
+```
 
 ### Create Branch
 ```shell
